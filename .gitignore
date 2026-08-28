@@ -1,0 +1,15 @@
+bin/
+obj/
+TestResults/
+artifacts/
+
+.vs/
+.idea/
+.vscode/
+
+*.user
+*.suo
+*.nupkg
+*.snupkg
+
+.DS_Store
